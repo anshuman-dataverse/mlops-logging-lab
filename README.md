@@ -86,6 +86,8 @@ pytest tests/ -v
 
 ## 📊 Example Output
 
+<img width="1906" height="822" alt="image" src="https://github.com/user-attachments/assets/c4ed167b-32e7-4ee5-b2f7-abf8502dfeda" />
+
 ```
 age -> mean: 54.366, max: 77.000
 sex -> mean: 0.683, max: 1.000
