@@ -1,0 +1,3 @@
+data_path: "heart.csv"
+log_level: "DEBUG"
+log_format: "json"
